@@ -1,5 +1,8 @@
 Lo primero que hay que tener para empezar la instalación de Moodle es el Xampp, a si que en el siguiente enlace se podrá ver la instalación [Documentación de la instalación de XAMPP y de WordPress](https://github.com/Jordi-Reyes/UF3A4-wordpress/wiki/Documentaci%C3%B3n-de-la-instalaci%C3%B3n-de-XAMPP-y-de-WordPress)
  
+Una vez tengamos el archivo de descarga de Moodle le cambiamos el nombre con el que queramos y que sea el mismo que el de la base de datos realizada anteriormente. Después de hacer eso meteremos la carpeta de Moodle descomprimida en la carpeta htdocs de Xampp, después de haber hecho esto en una pagina nueva pondremos lo siguiente en el buscador. 
+
+
 
 
 
