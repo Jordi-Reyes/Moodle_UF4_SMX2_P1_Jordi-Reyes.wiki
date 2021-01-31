@@ -31,3 +31,15 @@ Antes de continuar con la instalación vamos a la consola del Xampp, y nos metem
 Después nos saldrá si la instalación esta completada con éxito, es posible que tarde un poco 
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle8.PNG)
+
+Lo siguiente será completar el nombre de usuario, contraseña y demás
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle13.PNG)  
+
+Ahora habrá que configurar el correo saliente 
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle14.PNG)
+
+Y después de hacer todo lo anterior ya tendríamos el Moodle instalado 
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle15.PNG)  
