@@ -2,6 +2,7 @@ Lo primero que hay que tener para empezar la instalación de Moodle es el Xampp,
  
 Una vez tengamos el archivo de descarga de Moodle le cambiamos el nombre con el que queramos y que sea el mismo que el de la base de datos realizada anteriormente. Después de hacer eso meteremos la carpeta de Moodle descomprimida en la carpeta htdocs de Xampp, después de haber hecho esto en una pagina nueva pondremos lo siguiente en el buscador. 
 
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle1.PNG)
 
 
 
