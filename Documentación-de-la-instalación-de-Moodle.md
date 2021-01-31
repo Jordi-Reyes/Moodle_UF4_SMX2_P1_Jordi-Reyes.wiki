@@ -19,3 +19,12 @@ Después habrá que elegir el controlador de la base de datos
 Lo siguiente será completar los ajustes de la base de datos 
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle5.PNG)
+
+Después se tendrá que confirmar la instalación de Moodle
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle6.PNG)
+
+Antes de continuar con la instalación vamos a la consola del Xampp, y nos metemos en la configuración de apache y le quitamos el punto y coma a la siguiente línea 
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle7.PNG) 
+
