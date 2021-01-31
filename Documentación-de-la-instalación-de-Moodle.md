@@ -12,3 +12,6 @@ Lo siguiente será confirmar la ruta
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle3.PNG) 
 
+Después habrá que elegir el controlador de la base de datos
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle4.PNG)
