@@ -28,3 +28,6 @@ Antes de continuar con la instalación vamos a la consola del Xampp, y nos metem
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle7.PNG) 
 
+Después nos saldrá si la instalación esta completada con éxito, es posible que tarde un poco 
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle8.PNG)
