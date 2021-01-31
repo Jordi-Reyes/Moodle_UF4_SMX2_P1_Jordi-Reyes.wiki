@@ -15,3 +15,7 @@ Lo siguiente será confirmar la ruta
 Después habrá que elegir el controlador de la base de datos
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle4.PNG)
+
+Lo siguiente será completar los ajustes de la base de datos 
+
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle5.PNG)
