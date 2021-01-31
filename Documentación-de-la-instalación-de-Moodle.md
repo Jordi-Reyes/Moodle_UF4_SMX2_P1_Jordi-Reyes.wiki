@@ -4,7 +4,9 @@ Una vez tengamos el archivo de descarga de Moodle le cambiamos el nombre con el 
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle1.PNG)
 
+Una vez introducida la URL anterior saldrá esta pantalla para poder entrar al Moodle.  
 
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle2.PNG)
 
 
 
