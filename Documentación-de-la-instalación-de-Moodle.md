@@ -8,5 +8,7 @@ Una vez introducida la URL anterior saldrá esta pantalla para poder entrar al M
 
 ![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle2.PNG)
 
+Lo siguiente será confirmar la ruta
 
+![moodle](https://github.com/Jordi-Reyes/Moodle_UF4_SMX2_P1_Jordi-Reyes/blob/main/moodle3.PNG) 
 
